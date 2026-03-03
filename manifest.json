@@ -1,0 +1,22 @@
+{
+  "name": "Nubank",
+  "short_name": "Nubank",
+  "description": "Nubank é uma fintech brasileira que oferece serviços financeiros digitais, incluindo conta corrente, cartão de crédito e empréstimos, com foco em simplicidade e transparência.",
+  "start_url": "./index.html",
+  "display": "standalone",
+  "background_color": "#000000",
+  "theme_color": "#8A05BE",
+  "orientation": "portrait",
+  "icons": [
+    {
+      "src": "/icons/nubank-logo.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "/icons/nubank-logo.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

@@ -1,0 +1,190 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <link rel="manifest" href="manifest.json" />
+
+    <meta name="theme-color" content="#8A05BE" />
+
+    <link rel="apple-touch-icon" href="/icons/nubank-logo.png" />
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no"
+    />
+    <title>Clone Nubank - ETEC</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header class="header">
+      <div class="top-bar">
+        <div class="profile-icon">
+          <img src="/icone-perfil2.png" alt="Perfil" />
+        </div>
+        <div class="top-actions">
+          <button id="toggle-balance">
+            <img src="/icons/olho.png" alt="Ocultar Saldo" />
+          </button>
+          <button><img src="/icons/pergunta.png" alt="Ajuda" /></button>
+          <button><img src="/icons/mensagens.png" alt="Mensagens" /></button>
+        </div>
+      </div>
+      <h1 class="greeting">Olá, Lucas de Souza Rosa</h1>
+    </header>
+
+    <main>
+      <section class="account-section">
+        <div class="account-header">
+          <h2>Saldo em Conta</h2>
+          <h3>></h3>
+        </div>
+        <h3 class="balance" id="balance-value">R$ 12.240,01</h3>
+      </section>
+
+      <section class="actions-scroll">
+        <div class="action-item">
+          <div class="icon-circle"><img src="/icons/pix.png" alt="Pix" /></div>
+          <span>Área Pix</span>
+        </div>
+        <div class="action-item">
+          <div class="icon-circle">
+            <img src="/icons/barra.png" alt="Pagar" />
+          </div>
+          <span>Pagar</span>
+        </div>
+        <div class="action-item">
+          <div class="icon-circle">
+            <img src="/icons/enviar.png" alt="Transferir" />
+          </div>
+          <span>Transferir</span>
+        </div>
+        <div class="action-item">
+          <div class="icon-circle">
+            <img src="/icons/receber.png" alt="Depositar" />
+          </div>
+          <span>Depositar</span>
+        </div>
+        <div class="action-item">
+          <div class="icon-circle">
+            <img src="/icons/celular.png" alt="Recarga" />
+          </div>
+          <span>Recarga</span>
+        </div>
+        <div class="action-item">
+          <div class="icon-circle">
+            <img src="/icons/dinheiro.png" alt="Cobrar" />
+          </div>
+          <span>Cobrar</span>
+        </div>
+        <div class="action-item">
+          <div class="icon-circle">
+            <img src="/icons/enviar-bola.png" alt="Transferir Internac." />
+          </div>
+          <span>Transferir<br />Internac.</span>
+        </div>
+      </section>
+
+      <section class="my-cards-section">
+        <button class="my-cards-btn">
+          <img src="/icons/cartao.png" alt="Meus Cartões" />
+          <span>Meus Cartões</span>
+        </button>
+      </section>
+
+      <section class="notifications-scroll">
+        <div class="notification-card">
+          <p>
+            Seu <span class="purple-text">informe de rendimentos</span> 2021 já
+            está disponível
+          </p>
+        </div>
+        <div class="notification-card">
+          <p>
+            Você tem até R$ 12.500,00 disponíveis para
+            <span class="purple-text">empréstimo</span>.
+          </p>
+        </div>
+      </section>
+
+      <hr class="divider" />
+
+      <section class="credit-card-section">
+        <img
+          src="/icons/cartao.png"
+          alt="Cartão de Crédito"
+          class="section-icon"
+        />
+        <div class="section-header">
+          <h2>Cartão de crédito</h2>
+          <h3>></h3>
+        </div>
+        <p class="description">
+          Peça seu cartão de crédito sem anuidade e tenha mais controle da sua
+          vida financeira.
+        </p>
+        <button class="primary-btn">Pedir Cartão</button>
+      </section>
+
+      <hr class="divider" />
+
+      <section class="discover-section">
+        <h2>Descubra mais</h2>
+        <div class="discover-scroll">
+          <div class="discover-card">
+            <img
+              src="/icons/image 1.png"
+              alt="Portabilidade"
+              class="card-image"
+            />
+            <div class="card-content">
+              <h3>Portabilidade de salário</h3>
+              <p>Sua liberdade financeira começa com você escolhendo...</p>
+              <button class="primary-btn">Conhecer</button>
+            </div>
+          </div>
+
+          <div class="discover-card">
+            <img
+              src="/icons/image 1.png"
+              alt="Portabilidade"
+              class="card-image"
+            />
+            <div class="card-content">
+              <h3>Indique Nu para amigos</h3>
+              <p>Espalhe como é simples estar no controle.</p>
+              <button class="primary-btn">Conhecer</button>
+            </div>
+          </div>
+
+          <div class="discover-card">
+            <img
+              src="/icons/image 1.png"
+              alt="Portabilidade"
+              class="card-image"
+            />
+            <div class="card-content">
+              <h3>Confiabilidade Nu</h3>
+              <p>Sua segurança e tranquilidade em cada transação.</p>
+              <button class="primary-btn">Conhecer</button>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+    
+    <script>
+        if ('serviceWorker' in navigator) {
+            window.addEventListener('load', () => {
+                navigator.serviceWorker.register('./sw.js')
+                    .then(registration => {
+                        console.log('Service Worker registrado com sucesso:', registration.scope);
+                    })
+                    .catch(error => {
+                        console.log('Falha ao registrar o Service Worker:', error);
+                    });
+            });
+        }
+    </script>
+</body>
+</html>
